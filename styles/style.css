@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:wght@400;600&display=swap');
+
+/* VARIABLES CSS */
+:root{
+    --color-primario: #000000;
+    --color-secundario: #00FFDE;
+    --color-terciario: #9929EA;
+    --color-hover: #272727;
+    --fuente-montserrat: 'Montserrat', sans-serif;
+    --fuente-krona: 'Krona One', sans-serif;
+}
+
+
+* {
+    padding: 0;
+    margin:0;
+}
+
+body{
+    box-sizing: border-box;
+    background-color: var(--color-primario);
+    color: var(--color-secundario);
+    
+}
+
+header{
+    padding: 2% 0% 0% 15%;
+}
+
+.header_menu{
+    display: flex;
+    gap: 80px;
+}
+
+.header_menu_links{
+    /* 1 rem = 16px */
+    font-size: 1.5rem;
+    font-family: var(--fuente-montserrat);
+    color: var(--color-terciario);
+    text-decoration: none;
+}
+
+.presentacion {
+    padding: 6% 15%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 82px;
+}
+
+.presentacion_contenido{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.presentacion_contenido_titulo{
+    font-size: 2.25rem;
+    font-family: var(--fuente-krona);
+}
+
+.titulostack {
+    color: var(--color-terciario);
+}
+
+.presentacion_contenido_texto{
+    font-size: 1.5rem;
+    font-family: var(--fuente-montserrat);
+}
+
+.presentacion_enlaces{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+}
+
+.presentacion_enlaces_links{
+    background-color: var(--color-primario);
+    width: 50%;
+    text-align: center;
+    border-radius: 8px;
+    font-size:1.5rem;
+    font-weight: 600;
+    padding: 21.5px 0;
+    text-decoration: none;
+    color: white;
+    font-family: var(--fuente-montserrat);
+    border: 2px solid #22D4FD;/*en border los 2px son el ancho del borde, el solid es el tipo de borde, y despues el color del borde*/
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.presentacion_enlaces_links:hover{
+    background-color: var(--color-hover);
+}
+
+.presentacion_subtitulo{
+    font-family: var(--fuente-krona);
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--color-terciario);
+}
+
+.img{
+    width: 50%;
+}
+
+.footer{
+    background-color:var(--color-terciario);
+    padding: 20px;
+    display: flex;
+    color: var(--color-primario);
+    justify-content: center;
+    font-family: var(--fuente-montserrat);
+    font-size: 1.5rem;
+}
+
+/* MEDIA QUERIES
+    Se pone el parametro y despues dentro del media se pone lo que deberia hacer
+    Usando el @media hago que si el tamaño de la pantalla es menor a 1200px
+    muevo la imagen hacia otra parte de la pagina para que quede mejor
+    Hay muchas mas medias queries
+*/
+@media (max-width: 1200px ){
+    /* Personalizacion de la pagina para telefono/celulares  RESPONSIVIDAD*/ 
+    .header{
+        padding: 10%;
+    }
+    .header_menu{
+        justify-content: center;
+    }
+    .presentacion{
+        flex-direction: column-reverse;
+        padding: 5%;
+        /*cuando achico la pagina a menos de 1200px, cambio el flex-direction en el .presentacion
+     para que todo se ponga en una columna a la inversa y asi queda 
+     una cosa abajo de la otra en vez de al lado (flex-direction default es rows)*/
+    }
+    .presentacion_contenido{
+        width: auto;
+    }
+}
